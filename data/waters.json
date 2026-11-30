@@ -1,0 +1,2123 @@
+[
+  {
+    "id": "volvic",
+    "brand": "Volvic",
+    "product": "Naturelle",
+    "countries": [
+      "DE",
+      "FR",
+      "AT",
+      "IT",
+      "ES"
+    ],
+    "retailers": [
+      "rewe",
+      "edeka",
+      "lidl",
+      "aldi"
+    ],
+    "ca": 12,
+    "mg": 8,
+    "hco3": 74,
+    "na": 12,
+    "so4": 8.1,
+    "cl": 15,
+    "carbonation": "still",
+    "verified": "high",
+    "source": "https://en.wikipedia.org/wiki/Volvic_(water)",
+    "verifiedAt": "2026-05-02",
+    "availability": "national"
+  },
+  {
+    "id": "evian",
+    "brand": "Evian",
+    "product": "Natural Mineral Water",
+    "countries": [
+      "DE",
+      "FR",
+      "AT",
+      "IT",
+      "ES"
+    ],
+    "retailers": [
+      "rewe",
+      "edeka"
+    ],
+    "ca": 80,
+    "mg": 26,
+    "hco3": 360,
+    "na": 6.5,
+    "so4": 14,
+    "cl": 10,
+    "carbonation": "still",
+    "verified": "high",
+    "source": "https://www.evian.com",
+    "verifiedAt": "2026-05-02",
+    "availability": "national"
+  },
+  {
+    "id": "vittel",
+    "brand": "Vittel",
+    "product": "Grande Source",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc"
+    ],
+    "ca": 202,
+    "mg": 36,
+    "hco3": 402,
+    "na": 3.8,
+    "so4": 306,
+    "cl": 0,
+    "carbonation": "still",
+    "verified": "high",
+    "source": "https://en.wikipedia.org/wiki/Vittel_(water)",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "hepar",
+    "brand": "Hepar",
+    "product": "Magnesium",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc"
+    ],
+    "ca": 549,
+    "mg": 119,
+    "hco3": 384,
+    "na": 14,
+    "so4": 1530,
+    "cl": 13,
+    "carbonation": "still",
+    "verified": "high",
+    "source": "https://www.hepar.fr/eau-hepar/une-composition-minerale-unique",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "contrex",
+    "brand": "Contrex",
+    "product": "Naturelle",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc"
+    ],
+    "ca": 479,
+    "mg": 72.2,
+    "hco3": 403,
+    "na": 9.4,
+    "so4": 1187,
+    "cl": 10,
+    "carbonation": "still",
+    "verified": "high",
+    "source": "https://www.contrex.fr/eau-minerale-contrex/composition",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "voslauer-naturell",
+    "brand": "Voeslauer",
+    "product": "Naturell",
+    "countries": [
+      "AT"
+    ],
+    "retailers": [
+      "billa",
+      "spar",
+      "hofer"
+    ],
+    "ca": 80,
+    "mg": 28,
+    "hco3": 350,
+    "na": 8,
+    "so4": 30,
+    "cl": 8,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.voeslauer.com",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "roemerquelle-naturell",
+    "brand": "Roemerquelle",
+    "product": "Naturell",
+    "countries": [
+      "AT"
+    ],
+    "retailers": [
+      "billa",
+      "spar",
+      "hofer",
+      "lidl"
+    ],
+    "ca": 86,
+    "mg": 34,
+    "hco3": 360,
+    "na": 39,
+    "so4": 30,
+    "cl": 14,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.roemerquelle.at",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "lauretana",
+    "brand": "Lauretana",
+    "product": "Naturale",
+    "countries": [
+      "IT",
+      "DE"
+    ],
+    "retailers": [
+      "edeka"
+    ],
+    "ca": 1.7,
+    "mg": 1.5,
+    "hco3": 5.2,
+    "na": 1,
+    "so4": 0,
+    "cl": 0.5,
+    "carbonation": "still",
+    "verified": "high",
+    "source": "https://www.lauretana.com/it/proprieta.php",
+    "verifiedAt": "2026-05-02",
+    "regions": [
+      "BY",
+      "BW"
+    ],
+    "availability": "regional"
+  },
+  {
+    "id": "santanna",
+    "brand": "Sant'Anna",
+    "product": "Naturale",
+    "countries": [
+      "IT"
+    ],
+    "retailers": [
+      "conad",
+      "coop",
+      "esselunga",
+      "eurospin"
+    ],
+    "ca": 2.9,
+    "mg": 3.6,
+    "hco3": 10,
+    "na": 1.5,
+    "so4": 5,
+    "cl": 0.4,
+    "carbonation": "still",
+    "verified": "high",
+    "source": "https://www.santanna.it",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "levissima",
+    "brand": "Levissima",
+    "product": "Naturale",
+    "countries": [
+      "IT"
+    ],
+    "retailers": [
+      "conad",
+      "coop",
+      "esselunga",
+      "lidl",
+      "eurospin"
+    ],
+    "ca": 19.9,
+    "mg": 15.8,
+    "hco3": 56.8,
+    "na": 1.8,
+    "so4": 14,
+    "cl": 0.5,
+    "carbonation": "still",
+    "verified": "high",
+    "source": "https://www.levissima.it/origine/la-fonte/",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "acqua-panna",
+    "brand": "Acqua Panna",
+    "product": "Toscana",
+    "countries": [
+      "IT",
+      "DE",
+      "FR",
+      "AT",
+      "ES"
+    ],
+    "retailers": [
+      "rewe",
+      "edeka"
+    ],
+    "ca": 32.4,
+    "mg": 6.3,
+    "hco3": 102,
+    "na": 6.2,
+    "so4": 22,
+    "cl": 7.6,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.acquapanna.com",
+    "verifiedAt": "2026-05-02",
+    "availability": "national"
+  },
+  {
+    "id": "vera-naturale",
+    "brand": "Vera",
+    "product": "Naturale",
+    "countries": [
+      "IT"
+    ],
+    "retailers": [
+      "conad",
+      "coop",
+      "esselunga"
+    ],
+    "ca": 36,
+    "mg": 13,
+    "hco3": 167,
+    "na": 3,
+    "so4": 14,
+    "cl": 1,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.acquavera.it",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "smeraldina",
+    "brand": "Smeraldina",
+    "product": "Naturale",
+    "countries": [
+      "IT"
+    ],
+    "retailers": [
+      "conad",
+      "esselunga"
+    ],
+    "ca": 19,
+    "mg": 5,
+    "hco3": 75,
+    "na": 27,
+    "so4": 4,
+    "cl": 18,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.smeraldina.it",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "norda",
+    "brand": "Norda",
+    "product": "Naturale",
+    "countries": [
+      "IT"
+    ],
+    "retailers": [
+      "conad",
+      "coop"
+    ],
+    "ca": 36,
+    "mg": 18,
+    "hco3": 167,
+    "na": 2,
+    "so4": 16,
+    "cl": 1.2,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.acquanorda.it",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "uliveto",
+    "brand": "Uliveto",
+    "product": "Naturale",
+    "countries": [
+      "IT"
+    ],
+    "retailers": [
+      "conad",
+      "coop",
+      "esselunga"
+    ],
+    "ca": 175,
+    "mg": 30,
+    "hco3": 578,
+    "na": 76,
+    "so4": 91,
+    "cl": 79,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.uliveto.it",
+    "verifiedAt": "2026-07-25"
+  },
+  {
+    "id": "lete",
+    "brand": "Lete",
+    "product": "Naturale (effervescente naturale)",
+    "countries": [
+      "IT"
+    ],
+    "retailers": [
+      "conad",
+      "coop",
+      "esselunga"
+    ],
+    "ca": 122,
+    "mg": 6.8,
+    "hco3": 310,
+    "na": 5,
+    "so4": 16,
+    "cl": 7,
+    "carbonation": "medium",
+    "verified": "estimated",
+    "source": "https://www.acqualete.it",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "solan-de-cabras",
+    "brand": "Solan de Cabras",
+    "product": "Mineral Natural",
+    "countries": [
+      "ES"
+    ],
+    "retailers": [
+      "mercadona",
+      "carrefour",
+      "alcampo",
+      "dia"
+    ],
+    "ca": 56,
+    "mg": 26,
+    "hco3": 297,
+    "na": 1.5,
+    "so4": 17,
+    "cl": 1,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.solandecabras.es",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "lanjaron",
+    "brand": "Lanjaron",
+    "product": "Mineral Natural",
+    "countries": [
+      "ES"
+    ],
+    "retailers": [
+      "mercadona",
+      "carrefour",
+      "alcampo"
+    ],
+    "ca": 33,
+    "mg": 16,
+    "hco3": 154,
+    "na": 13,
+    "so4": 8,
+    "cl": 6,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.aguasdelanjaron.com",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "bezoya",
+    "brand": "Bezoya",
+    "product": "Mineral Natural",
+    "countries": [
+      "ES"
+    ],
+    "retailers": [
+      "mercadona",
+      "carrefour",
+      "alcampo",
+      "dia"
+    ],
+    "ca": 1.6,
+    "mg": 0.4,
+    "hco3": 9,
+    "na": 1.8,
+    "so4": 2,
+    "cl": 0.5,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.bezoya.es",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "veri",
+    "brand": "Veri",
+    "product": "Mineral Natural",
+    "countries": [
+      "ES"
+    ],
+    "retailers": [
+      "carrefour",
+      "alcampo"
+    ],
+    "ca": 60,
+    "mg": 11,
+    "hco3": 270,
+    "na": 5,
+    "so4": 10,
+    "cl": 5,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.aguasdeveri.com",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "font-vella",
+    "brand": "Font Vella",
+    "product": "Mineral Natural",
+    "countries": [
+      "ES"
+    ],
+    "retailers": [
+      "mercadona",
+      "carrefour",
+      "alcampo",
+      "dia"
+    ],
+    "ca": 41,
+    "mg": 9.5,
+    "hco3": 162,
+    "na": 12.5,
+    "so4": 11,
+    "cl": 7,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.fontvella.es",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "aquabona",
+    "brand": "Aquabona",
+    "product": "Mineral Natural",
+    "countries": [
+      "ES"
+    ],
+    "retailers": [
+      "carrefour",
+      "alcampo"
+    ],
+    "ca": 50,
+    "mg": 10,
+    "hco3": 200,
+    "na": 5,
+    "so4": 10,
+    "cl": 5,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.aquabona.es",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "cristaline",
+    "brand": "Cristaline",
+    "product": "Source Aurele/variable",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 71,
+    "mg": 5.5,
+    "hco3": 230,
+    "na": 11.2,
+    "so4": 11,
+    "cl": 20,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.cristaline.com",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "mont-roucous",
+    "brand": "Mont Roucous",
+    "product": "Naturelle",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "monoprix"
+    ],
+    "ca": 2.4,
+    "mg": 0.2,
+    "hco3": 4.9,
+    "na": 2.7,
+    "so4": 3,
+    "cl": 3,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.montroucous.fr",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "wattwiller",
+    "brand": "Wattwiller",
+    "product": "Naturelle",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "monoprix"
+    ],
+    "ca": 51,
+    "mg": 22,
+    "hco3": 322,
+    "na": 3,
+    "so4": 35,
+    "cl": 6,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.wattwiller.com",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "plancoet",
+    "brand": "Plancoet",
+    "product": "Naturelle",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "monoprix",
+      "leclerc"
+    ],
+    "ca": 36,
+    "mg": 23,
+    "hco3": 240,
+    "na": 36,
+    "so4": 17,
+    "cl": 50,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.plancoet.com",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "thonon",
+    "brand": "Thonon",
+    "product": "Naturelle",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "monoprix"
+    ],
+    "ca": 103,
+    "mg": 16,
+    "hco3": 348,
+    "na": 5,
+    "so4": 14,
+    "cl": 9,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.thonon.fr",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "rozana",
+    "brand": "Rozana",
+    "product": "Naturelle",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "monoprix"
+    ],
+    "ca": 301,
+    "mg": 160,
+    "hco3": 1837,
+    "na": 493,
+    "so4": 18,
+    "cl": 32,
+    "carbonation": "sparkling",
+    "verified": "estimated",
+    "source": "https://www.rozana.fr",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "fuerst-bismarck-still",
+    "brand": "Fürst Bismarck",
+    "product": "Still",
+    "countries": [
+      "DE"
+    ],
+    "retailers": [
+      "rewe",
+      "edeka",
+      "kaufland"
+    ],
+    "ca": 60.8,
+    "mg": 4,
+    "hco3": 188,
+    "na": 10.2,
+    "so4": 14,
+    "cl": 14.9,
+    "carbonation": "still",
+    "verified": "high",
+    "source": "https://www.fuerstbismarckquelle.de/produkte",
+    "verifiedAt": "2026-07-29",
+    "regions": [
+      "SH",
+      "HH",
+      "NI",
+      "HB",
+      "MV"
+    ],
+    "availability": "regional"
+  },
+  {
+    "id": "badoit",
+    "brand": "Badoit",
+    "product": "Naturelle (lightly sparkling)",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 153,
+    "mg": 80,
+    "hco3": 1300,
+    "na": 180,
+    "carbonation": "sparkling",
+    "verified": "estimated",
+    "source": "https://www.badoit.fr",
+    "verifiedAt": "2026-07-25",
+    "so4": 35,
+    "cl": 54
+  },
+  {
+    "id": "courmayeur",
+    "brand": "Courmayeur",
+    "product": "Naturelle",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 565,
+    "mg": 56,
+    "hco3": 168,
+    "na": 0.6,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.courmayeur-acqua.com",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "cristaline-arline",
+    "brand": "Cristaline",
+    "product": "Source Arline",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 165,
+    "mg": 36,
+    "hco3": 350,
+    "na": 8,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.cristaline.fr",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "cristaline-aurele",
+    "brand": "Cristaline",
+    "product": "Source Aurèle",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 106,
+    "mg": 4.2,
+    "hco3": 175,
+    "na": 3.5,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.cristaline.fr",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "cristaline-celine",
+    "brand": "Cristaline",
+    "product": "Source Céline",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 68,
+    "mg": 7,
+    "hco3": 180,
+    "na": 11,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.cristaline.fr",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "cristaline-chantereine",
+    "brand": "Cristaline",
+    "product": "Source Chantereine",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 119,
+    "mg": 28,
+    "hco3": 295,
+    "na": 6,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.cristaline.fr",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "cristaline-cristal-roc",
+    "brand": "Cristaline",
+    "product": "Source Cristal-Roc",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 73,
+    "mg": 2,
+    "hco3": 130,
+    "na": 4.5,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.cristaline.fr",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "cristaline-elena",
+    "brand": "Cristaline",
+    "product": "Source Elena",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 67.5,
+    "mg": 6.9,
+    "hco3": 175,
+    "na": 8.4,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.cristaline.fr",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "cristaline-eleonore",
+    "brand": "Cristaline",
+    "product": "Source Eleonore",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 67,
+    "mg": 14.7,
+    "hco3": 200,
+    "na": 20.8,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.cristaline.fr",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "cristaline-emma",
+    "brand": "Cristaline",
+    "product": "Source Emma",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 38,
+    "mg": 15,
+    "hco3": 130,
+    "na": 11,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.cristaline.fr",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "cristaline-isabelle",
+    "brand": "Cristaline",
+    "product": "Source Isabelle",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 1.5,
+    "mg": 2.2,
+    "hco3": 12,
+    "na": 12.5,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.cristaline.fr",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "cristaline-la-doye",
+    "brand": "Cristaline",
+    "product": "Source La Doye",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 64.5,
+    "mg": 3.5,
+    "hco3": 130,
+    "na": 12,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.cristaline.fr",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "cristaline-louise",
+    "brand": "Cristaline",
+    "product": "Source Louise",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 65,
+    "mg": 26,
+    "hco3": 220,
+    "na": 55,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.cristaline.fr",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "cristaline-lydivine",
+    "brand": "Cristaline",
+    "product": "Source Lydivine",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 120,
+    "mg": 25,
+    "hco3": 280,
+    "na": 7,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.cristaline.fr",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "cristaline-metzeral",
+    "brand": "Cristaline",
+    "product": "Source Metzeral",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 6.4,
+    "mg": 1.2,
+    "hco3": 22,
+    "na": 3,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.cristaline.fr",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "cristaline-rey",
+    "brand": "Cristaline",
+    "product": "Source Rey",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 54,
+    "mg": 6,
+    "hco3": 110,
+    "na": 1.4,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.cristaline.fr",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "cristaline-roxane",
+    "brand": "Cristaline",
+    "product": "Source Roxane",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 98,
+    "mg": 2,
+    "hco3": 155,
+    "na": 3.1,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.cristaline.fr",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "cristaline-sainte-cecile",
+    "brand": "Cristaline",
+    "product": "Source Sainte-Cécile",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 39,
+    "mg": 25,
+    "hco3": 145,
+    "na": 19,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.cristaline.fr",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "cristaline-saint-jean",
+    "brand": "Cristaline",
+    "product": "Source Saint-Jean-Baptiste",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 82,
+    "mg": 7.4,
+    "hco3": 145,
+    "na": 7.3,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.cristaline.fr",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "cristaline-saint-martin",
+    "brand": "Cristaline",
+    "product": "Source Saint-Martin",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 68,
+    "mg": 11,
+    "hco3": 145,
+    "na": 21,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.cristaline.fr",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "cristaline-saint-medard",
+    "brand": "Cristaline",
+    "product": "Source Saint-Médard",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 40,
+    "mg": 11,
+    "hco3": 95,
+    "na": 47,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.cristaline.fr",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "la-salvetat",
+    "brand": "La Salvetat",
+    "product": "Naturelle (sparkling)",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 160,
+    "mg": 17.5,
+    "hco3": 400,
+    "na": 5,
+    "carbonation": "sparkling",
+    "verified": "estimated",
+    "source": "https://www.lasalvetat.com",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "perrier",
+    "brand": "Perrier",
+    "product": "Sparkling",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 150,
+    "mg": 3.9,
+    "hco3": 390,
+    "na": 9.6,
+    "carbonation": "sparkling",
+    "verified": "estimated",
+    "source": "https://www.perrier.com",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "vichy-celestins",
+    "brand": "Vichy Célestins",
+    "product": "Sparkling",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 103,
+    "mg": 10,
+    "hco3": 2989,
+    "na": 1172,
+    "carbonation": "sparkling",
+    "verified": "estimated",
+    "source": "https://www.vichy-celestins.fr",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "vichy-saint-yorre",
+    "brand": "Saint-Yorre",
+    "product": "Sparkling",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 90,
+    "mg": 11,
+    "hco3": 4368,
+    "na": 1708,
+    "carbonation": "sparkling",
+    "verified": "estimated",
+    "source": "https://www.saint-yorre.com",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "quezac",
+    "brand": "Quézac",
+    "product": "Sparkling",
+    "countries": [
+      "FR"
+    ],
+    "retailers": [
+      "carrefour",
+      "leclerc",
+      "auchan",
+      "monoprix"
+    ],
+    "ca": 165,
+    "mg": 69,
+    "hco3": 1685,
+    "na": 110,
+    "carbonation": "sparkling",
+    "verified": "estimated",
+    "source": "https://www.quezac.fr",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "acqua-fiuggi",
+    "brand": "Fiuggi",
+    "product": "Naturale",
+    "countries": [
+      "IT"
+    ],
+    "retailers": [
+      "conad",
+      "coop",
+      "esselunga",
+      "lidl"
+    ],
+    "ca": 17,
+    "mg": 6,
+    "hco3": 53,
+    "na": 6,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.fiuggi.com",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "ferrarelle",
+    "brand": "Ferrarelle",
+    "product": "Naturale frizzante",
+    "countries": [
+      "IT"
+    ],
+    "retailers": [
+      "conad",
+      "coop",
+      "esselunga",
+      "lidl"
+    ],
+    "ca": 365,
+    "mg": 18,
+    "hco3": 1438,
+    "na": 49,
+    "carbonation": "sparkling",
+    "verified": "estimated",
+    "source": "https://www.ferrarelle.it",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "acqua-recoaro",
+    "brand": "Recoaro",
+    "product": "Lia Naturale",
+    "countries": [
+      "IT"
+    ],
+    "retailers": [
+      "conad",
+      "coop",
+      "esselunga",
+      "lidl"
+    ],
+    "ca": 95,
+    "mg": 22,
+    "hco3": 326,
+    "na": 4,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.acquarecoaro.it",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "acqua-boario",
+    "brand": "Boario",
+    "product": "Naturale",
+    "countries": [
+      "IT"
+    ],
+    "retailers": [
+      "conad",
+      "coop",
+      "esselunga",
+      "lidl"
+    ],
+    "ca": 138,
+    "mg": 30,
+    "hco3": 432,
+    "na": 4,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.terme-boario.it",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "acqua-galvanina",
+    "brand": "Galvanina",
+    "product": "Naturale",
+    "countries": [
+      "IT"
+    ],
+    "retailers": [
+      "conad",
+      "coop",
+      "esselunga",
+      "lidl"
+    ],
+    "ca": 38,
+    "mg": 9,
+    "hco3": 140,
+    "na": 3,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.galvanina.com",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "rocchetta",
+    "brand": "Rocchetta",
+    "product": "Naturale",
+    "countries": [
+      "IT"
+    ],
+    "retailers": [
+      "conad",
+      "coop",
+      "esselunga",
+      "lidl"
+    ],
+    "ca": 40,
+    "mg": 23,
+    "hco3": 233,
+    "na": 3,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.acquarocchetta.it",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "acqua-spuma",
+    "brand": "Spumador",
+    "product": "Naturale",
+    "countries": [
+      "IT"
+    ],
+    "retailers": [
+      "conad",
+      "coop",
+      "esselunga",
+      "lidl"
+    ],
+    "ca": 72,
+    "mg": 27,
+    "hco3": 280,
+    "na": 8,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.spumador.it",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "san-benedetto",
+    "brand": "San Benedetto",
+    "product": "Naturale",
+    "countries": [
+      "IT"
+    ],
+    "retailers": [
+      "conad",
+      "coop",
+      "esselunga",
+      "lidl"
+    ],
+    "ca": 46,
+    "mg": 28,
+    "hco3": 287,
+    "na": 6.6,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.sanbenedetto.it",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "monte-cimone",
+    "brand": "Monte Cimone",
+    "product": "Naturale",
+    "countries": [
+      "IT"
+    ],
+    "retailers": [
+      "conad",
+      "coop",
+      "esselunga",
+      "lidl"
+    ],
+    "ca": 19,
+    "mg": 5,
+    "hco3": 62,
+    "na": 2,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.acquamontecimone.it",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "plose",
+    "brand": "Plose",
+    "product": "Naturale",
+    "countries": [
+      "IT"
+    ],
+    "retailers": [
+      "conad",
+      "coop",
+      "esselunga",
+      "lidl"
+    ],
+    "ca": 23,
+    "mg": 1.6,
+    "hco3": 31,
+    "na": 1.5,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.plose.com",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "acqua-sangemini",
+    "brand": "Sangemini",
+    "product": "Naturale",
+    "countries": [
+      "IT"
+    ],
+    "retailers": [
+      "conad",
+      "coop",
+      "esselunga",
+      "lidl"
+    ],
+    "ca": 327,
+    "mg": 18.5,
+    "hco3": 836,
+    "na": 18,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.sangemini.com",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "cabreiroa",
+    "brand": "Cabreiroá",
+    "product": "Mineral Natural",
+    "countries": [
+      "ES"
+    ],
+    "retailers": [
+      "mercadona",
+      "carrefour",
+      "alcampo",
+      "dia"
+    ],
+    "ca": 6,
+    "mg": 3,
+    "hco3": 235,
+    "na": 96,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.cabreiroa.com",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "fuente-liviana",
+    "brand": "Fuente Liviana",
+    "product": "Mineral Natural",
+    "countries": [
+      "ES"
+    ],
+    "retailers": [
+      "mercadona",
+      "carrefour",
+      "alcampo",
+      "dia"
+    ],
+    "ca": 21,
+    "mg": 6,
+    "hco3": 90,
+    "na": 4,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.fuenteliviana.com",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "agua-de-cuevas",
+    "brand": "Agua de Cuevas",
+    "product": "Mineral Natural",
+    "countries": [
+      "ES"
+    ],
+    "retailers": [
+      "mercadona",
+      "carrefour",
+      "alcampo",
+      "dia"
+    ],
+    "ca": 32,
+    "mg": 4,
+    "hco3": 110,
+    "na": 4,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.aguadecuevas.es",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "font-d-or",
+    "brand": "Font d'Or",
+    "product": "Mineral Natural",
+    "countries": [
+      "ES"
+    ],
+    "retailers": [
+      "mercadona",
+      "carrefour",
+      "alcampo",
+      "dia"
+    ],
+    "ca": 48,
+    "mg": 12,
+    "hco3": 165,
+    "na": 12,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.fontdor.es",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "solares",
+    "brand": "Solares",
+    "product": "Mineral Natural",
+    "countries": [
+      "ES"
+    ],
+    "retailers": [
+      "mercadona",
+      "carrefour",
+      "alcampo",
+      "dia"
+    ],
+    "ca": 28,
+    "mg": 5,
+    "hco3": 90,
+    "na": 14,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.aguasolares.com",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "mondariz",
+    "brand": "Mondariz",
+    "product": "Mineral Natural",
+    "countries": [
+      "ES"
+    ],
+    "retailers": [
+      "mercadona",
+      "carrefour",
+      "alcampo",
+      "dia"
+    ],
+    "ca": 39,
+    "mg": 21,
+    "hco3": 280,
+    "na": 36,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.mondariz.es",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "vichy-catalan",
+    "brand": "Vichy Catalan",
+    "product": "Mineral Natural (sparkling)",
+    "countries": [
+      "ES"
+    ],
+    "retailers": [
+      "mercadona",
+      "carrefour",
+      "alcampo",
+      "dia"
+    ],
+    "ca": 60,
+    "mg": 9,
+    "hco3": 2081,
+    "na": 1110,
+    "carbonation": "sparkling",
+    "verified": "estimated",
+    "source": "https://www.vichycatalan.com",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "malavella",
+    "brand": "Malavella",
+    "product": "Mineral Natural (sparkling)",
+    "countries": [
+      "ES"
+    ],
+    "retailers": [
+      "mercadona",
+      "carrefour",
+      "alcampo",
+      "dia"
+    ],
+    "ca": 90,
+    "mg": 10,
+    "hco3": 2150,
+    "na": 1110,
+    "carbonation": "sparkling",
+    "verified": "estimated",
+    "source": "https://www.malavella.com",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "alzola",
+    "brand": "Alzola",
+    "product": "Mineral Natural",
+    "countries": [
+      "ES"
+    ],
+    "retailers": [
+      "mercadona",
+      "carrefour",
+      "alcampo",
+      "dia"
+    ],
+    "ca": 25,
+    "mg": 9,
+    "hco3": 95,
+    "na": 10,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.aguasalzola.com",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "insalus",
+    "brand": "Insalus",
+    "product": "Mineral Natural",
+    "countries": [
+      "ES"
+    ],
+    "retailers": [
+      "mercadona",
+      "carrefour",
+      "alcampo",
+      "dia"
+    ],
+    "ca": 232,
+    "mg": 53,
+    "hco3": 853,
+    "na": 23,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://www.insalus.es",
+    "verifiedAt": "2026-05-02"
+  },
+  {
+    "id": "waldquelle-still",
+    "brand": "Waldquelle",
+    "product": "Waldquelle Still",
+    "countries": [
+      "AT"
+    ],
+    "ca": 85.5,
+    "mg": 15,
+    "hco3": 284,
+    "na": 16.5,
+    "so4": 39,
+    "cl": 9.6,
+    "carbonation": "still",
+    "retailers": [
+      "billa",
+      "penny"
+    ],
+    "verified": "high",
+    "source": "https://waldquelle.at/produkte/waldquelle-still/",
+    "verifiedAt": "2026-07-25"
+  },
+  {
+    "id": "gasteiner-still",
+    "brand": "Gasteiner",
+    "product": "Gasteiner Mineralwasser Still",
+    "countries": [
+      "AT"
+    ],
+    "ca": 31,
+    "mg": 1.45,
+    "hco3": 81.7,
+    "na": 16.3,
+    "so4": 33,
+    "cl": 11.7,
+    "carbonation": "still",
+    "retailers": [
+      "spar",
+      "billa",
+      "interspar",
+      "mpreis"
+    ],
+    "verified": "high",
+    "source": "https://www.gasteiner.at/mineralwasser/mineralwasser-still",
+    "verifiedAt": "2026-07-25"
+  },
+  {
+    "id": "billa-mineralwasser-still",
+    "brand": "Billa (Eigenmarke)",
+    "product": "BILLA Mineralwasser still",
+    "countries": [
+      "AT"
+    ],
+    "ca": 30,
+    "mg": 15,
+    "hco3": 170,
+    "na": 5,
+    "so4": 11,
+    "cl": 4.7,
+    "carbonation": "still",
+    "retailers": [
+      "billa"
+    ],
+    "verified": "high",
+    "source": "https://shop.billa.at/produkte/billa-mineralwasser-still-00763668",
+    "verifiedAt": "2026-07-25"
+  },
+  {
+    "id": "alpquell-still",
+    "brand": "Alpquell",
+    "product": "Alpquell Mineralwasser ohne (still)",
+    "countries": [
+      "AT"
+    ],
+    "ca": 250,
+    "mg": 43,
+    "hco3": 267,
+    "na": 5.1,
+    "so4": 600,
+    "cl": 7.4,
+    "carbonation": "still",
+    "retailers": [
+      "interspar",
+      "spar",
+      "mpreis"
+    ],
+    "verified": "high",
+    "source": "https://www.alpquell.com/",
+    "verifiedAt": "2026-07-25"
+  },
+  {
+    "id": "vitasnella-naturale",
+    "brand": "Vitasnella",
+    "product": "Naturale",
+    "countries": [
+      "IT"
+    ],
+    "ca": 96,
+    "mg": 29,
+    "hco3": 313,
+    "na": 3.5,
+    "so4": 106,
+    "carbonation": "still",
+    "verified": "high",
+    "source": "https://www.acquavitasnella.it/la-naturale/",
+    "verifiedAt": "2026-07-25"
+  },
+  {
+    "id": "surgiva-naturale",
+    "brand": "Surgiva",
+    "product": "Naturale",
+    "countries": [
+      "IT"
+    ],
+    "ca": 7.5,
+    "mg": 0.5,
+    "hco3": 24.5,
+    "na": 1.4,
+    "so4": 3.3,
+    "cl": 0.4,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "http://www.acqua2o.it/labelitalia/surgiva/surgiva.htm",
+    "verifiedAt": "2026-07-25"
+  },
+  {
+    "id": "conad-acqua-minerale-naturale",
+    "brand": "Conad",
+    "product": "Acqua Minerale Naturale 1,5L",
+    "countries": [
+      "IT"
+    ],
+    "ca": 35.2,
+    "mg": 5.6,
+    "hco3": 136,
+    "na": 3.8,
+    "so4": 1.6,
+    "carbonation": "still",
+    "retailers": [
+      "conad"
+    ],
+    "verified": "high",
+    "source": "https://spesaonline.conad.it/p/conad-acqua-minerale-naturale-15-l--279757",
+    "verifiedAt": "2026-07-25"
+  },
+  {
+    "id": "esselunga-dolomiti-naturale",
+    "brand": "Esselunga",
+    "product": "Sorgente Dolomiti Naturale",
+    "countries": [
+      "IT"
+    ],
+    "ca": 22.7,
+    "mg": 8.3,
+    "hco3": 90.1,
+    "na": 1.5,
+    "so4": 20.36,
+    "cl": 0.7,
+    "carbonation": "still",
+    "retailers": [
+      "esselunga"
+    ],
+    "verified": "estimated",
+    "source": "https://www.miaspesa.it/spesa/acqua-bibite/esselunga/33773-esselunga-sorgente-dolomiti-naturale-conf.html",
+    "verifiedAt": "2026-07-25"
+  },
+  {
+    "id": "ogeu-naturelle",
+    "brand": "Ogeu",
+    "product": "Ogeu Pyrénées Eau Minérale Naturelle Plate",
+    "countries": [
+      "FR"
+    ],
+    "ca": 47.4,
+    "mg": 15.1,
+    "hco3": 180,
+    "na": 16,
+    "so4": 35.5,
+    "cl": 20.7,
+    "carbonation": "still",
+    "retailers": [
+      "carrefour",
+      "super u"
+    ],
+    "verified": "high",
+    "source": "https://www.ogeu.com/produit/ogeu",
+    "verifiedAt": "2026-07-25"
+  },
+  {
+    "id": "native-intermarche-centre-val-de-loire",
+    "brand": "Native",
+    "product": "Native Eau Minérale Naturelle du Centre-Val de Loire",
+    "countries": [
+      "FR"
+    ],
+    "ca": 48.3,
+    "mg": 4.8,
+    "hco3": 153.1,
+    "na": 5.8,
+    "so4": 18.9,
+    "cl": 6.9,
+    "carbonation": "still",
+    "retailers": [
+      "intermarché"
+    ],
+    "verified": "high",
+    "source": "https://www.intermarche.com/produit/eau-minerale-naturelle-du-centre-val-de-loire/3250392927912",
+    "verifiedAt": "2026-07-25"
+  },
+  {
+    "id": "velleminfroy-naturelle",
+    "brand": "Velleminfroy",
+    "product": "Velleminfroy Eau Minérale Naturelle Plate",
+    "countries": [
+      "FR"
+    ],
+    "ca": 510,
+    "mg": 66,
+    "hco3": 322,
+    "na": 10.3,
+    "so4": 1400,
+    "cl": 3.2,
+    "carbonation": "still",
+    "retailers": [
+      "carrefour",
+      "intermarché",
+      "auchan",
+      "leclerc"
+    ],
+    "verified": "high",
+    "source": "https://www.velleminfroy.fr/mineralite-unique/",
+    "verifiedAt": "2026-07-25"
+  },
+  {
+    "id": "viladrau-agua-mineral-natural",
+    "brand": "Viladrau",
+    "product": "Agua Mineral Natural",
+    "countries": [
+      "ES"
+    ],
+    "ca": 28.9,
+    "mg": 6,
+    "hco3": 118,
+    "na": 8.6,
+    "so4": 10.2,
+    "cl": 4.1,
+    "carbonation": "still",
+    "retailers": [
+      "caprabo"
+    ],
+    "verified": "estimated",
+    "source": "https://homatic.es/informacion-nutricional-productos/bebidas-frias/aguas/agua-viladrau-33cl/",
+    "verifiedAt": "2026-07-25"
+  },
+  {
+    "id": "fuensanta-agua-mineral-natural",
+    "brand": "Fuensanta",
+    "product": "Agua Mineral Natural",
+    "countries": [
+      "ES"
+    ],
+    "ca": 60.4,
+    "mg": 5.8,
+    "hco3": 176,
+    "na": 7.4,
+    "so4": 20.8,
+    "cl": 8.4,
+    "carbonation": "still",
+    "verified": "high",
+    "source": "https://fuensanta.com/nuestra-agua/salud/",
+    "verifiedAt": "2026-07-25"
+  },
+  {
+    "id": "vilas-del-turbon-agua-mineral-natural",
+    "brand": "Vilas del Turbón",
+    "product": "Agua Mineral Natural",
+    "countries": [
+      "ES"
+    ],
+    "ca": 49.8,
+    "mg": 1.2,
+    "hco3": 158,
+    "na": 0.5,
+    "so4": 3.3,
+    "cl": 0.9,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://grupberca.com/agua-mineral/vilas-del-turbon-pack-6/",
+    "verifiedAt": "2026-07-25"
+  },
+  {
+    "id": "sant-aniol-agua-mineral-natural",
+    "brand": "Sant Aniol",
+    "product": "Agua Mineral Natural (sin gas)",
+    "countries": [
+      "ES"
+    ],
+    "ca": 91.9,
+    "mg": 17.5,
+    "hco3": 344.4,
+    "na": 7,
+    "carbonation": "still",
+    "retailers": [
+      "carrefour",
+      "el corte inglés",
+      "alcampo"
+    ],
+    "verified": "high",
+    "source": "https://www.santaniol.com/es/agua-mineral-origen-volcanico/",
+    "verifiedAt": "2026-07-25"
+  },
+  {
+    "id": "betelu-agua-mineral-natural",
+    "brand": "Betelu",
+    "product": "Agua Mineral Natural",
+    "countries": [
+      "ES"
+    ],
+    "ca": 89,
+    "mg": 15.7,
+    "hco3": 252,
+    "na": 142,
+    "so4": 78,
+    "cl": 201,
+    "carbonation": "still",
+    "retailers": [
+      "eroski"
+    ],
+    "verified": "high",
+    "source": "https://betelu.com/",
+    "verifiedAt": "2026-07-25"
+  },
+  {
+    "id": "sierra-cazorla-agua-mineral-natural",
+    "brand": "Sierra Cazorla",
+    "product": "Agua Mineral Natural",
+    "countries": [
+      "ES"
+    ],
+    "ca": 78.6,
+    "mg": 48.5,
+    "hco3": 408.7,
+    "na": 1.26,
+    "carbonation": "still",
+    "retailers": [
+      "alcampo"
+    ],
+    "verified": "estimated",
+    "source": "https://hmontesinos.es/aguas/742-agua-mineral-sierra-cazorla-garrafa-de-10-l.html",
+    "verifiedAt": "2026-07-25"
+  },
+  {
+    "id": "cortes-agua-mineral-natural",
+    "brand": "Cortes",
+    "product": "Agua Mineral Natural",
+    "countries": [
+      "ES"
+    ],
+    "ca": 83.7,
+    "mg": 8.6,
+    "hco3": 266.8,
+    "na": 7.7,
+    "so4": 22.9,
+    "carbonation": "still",
+    "verified": "estimated",
+    "source": "https://es.wikipedia.org/wiki/Cortes_(agua)",
+    "verifiedAt": "2026-07-25"
+  },
+  {
+    "id": "rheinsberger-preussenquelle-still",
+    "brand": "Rheinsberger Preussenquelle",
+    "product": "Still",
+    "countries": [
+      "DE"
+    ],
+    "retailers": [
+      "edeka"
+    ],
+    "ca": 62.9,
+    "mg": 7,
+    "hco3": 234,
+    "na": 6.4,
+    "so4": 7.9,
+    "cl": 4.3,
+    "carbonation": "still",
+    "availability": "regional",
+    "regions": [
+      "BE",
+      "BB"
+    ],
+    "verified": "high",
+    "source": "https://addilo.de/Rheinsberger-Preussenquelle-Bio-Still-6-x-1-0-l/122950206",
+    "verifiedAt": "2026-08-03"
+  }
+]

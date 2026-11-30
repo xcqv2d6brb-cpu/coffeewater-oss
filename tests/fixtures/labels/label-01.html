@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<title>Etikett Bergquell Sprudel</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 800px;
+    height: 1100px;
+  }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: #eef4f1;
+    color: #1a2b22;
+  }
+  .label {
+    width: 800px;
+    height: 1100px;
+    padding: 48px 56px;
+    background: linear-gradient(180deg, #eef4f1 0%, #dfeee6 100%);
+    border: 10px solid #0d3b2e;
+    outline: 2px solid #0d3b2e;
+    outline-offset: -22px;
+    position: relative;
+  }
+  .brand {
+    text-align: center;
+    font-size: 54px;
+    letter-spacing: 4px;
+    color: #0d3b2e;
+    text-transform: uppercase;
+    font-weight: bold;
+  }
+  .subbrand {
+    text-align: center;
+    font-size: 20px;
+    letter-spacing: 6px;
+    color: #2f5c48;
+    margin-top: 6px;
+    text-transform: uppercase;
+  }
+  .claim {
+    text-align: center;
+    font-size: 22px;
+    font-style: italic;
+    color: #1a2b22;
+    margin-top: 28px;
+  }
+  .badge {
+    margin: 26px auto 0;
+    width: 260px;
+    text-align: center;
+    border: 2px solid #0d3b2e;
+    border-radius: 4px;
+    padding: 8px 12px;
+    font-size: 17px;
+    letter-spacing: 1px;
+    color: #0d3b2e;
+    font-weight: bold;
+  }
+  .section-title {
+    margin-top: 40px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #0d3b2e;
+    border-bottom: 2px solid #0d3b2e;
+    padding-bottom: 6px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+    font-size: 19px;
+  }
+  table caption {
+    text-align: left;
+    font-size: 15px;
+    color: #3a4a42;
+    margin-bottom: 8px;
+    caption-side: top;
+  }
+  th, td {
+    text-align: left;
+    padding: 9px 6px;
+    border-bottom: 1px solid #b9cec3;
+  }
+  th {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #3a4a42;
+    border-bottom: 2px solid #0d3b2e;
+  }
+  td.value {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    font-weight: bold;
+  }
+  td.unit {
+    text-align: left;
+    color: #3a4a42;
+    width: 90px;
+  }
+  .addendum {
+    margin-top: 24px;
+    font-size: 18px;
+    color: #1a2b22;
+  }
+  .footer {
+    position: absolute;
+    bottom: 44px;
+    left: 56px;
+    right: 56px;
+    font-size: 13px;
+    color: #3a4a42;
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #b9cec3;
+    padding-top: 10px;
+  }
+</style>
+</head>
+<body>
+  <div class="label">
+    <div class="brand">Bergquell</div>
+    <div class="subbrand">Natürliches Mineralwasser</div>
+    <div class="claim">Mit Kohlensäure versetzt</div>
+    <div class="badge">Amtlich anerkannter<br />Mineralbrunnen</div>
+
+    <div class="section-title">Mineralstoffe in mg/l</div>
+    <table>
+      <caption>Analyse der amtlich anerkannten Quellenschutzstelle</caption>
+      <thead>
+        <tr><th>Bestandteil</th><th>Gehalt</th><th></th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Calcium (Ca<sup>2+</sup>)</td><td class="value">348</td><td class="unit">mg/l</td></tr>
+        <tr><td>Magnesium (Mg<sup>2+</sup>)</td><td class="value">108</td><td class="unit">mg/l</td></tr>
+        <tr><td>Natrium (Na<sup>+</sup>)</td><td class="value">118</td><td class="unit">mg/l</td></tr>
+        <tr><td>Hydrogencarbonat (HCO3<sup>-</sup>)</td><td class="value">1.816</td><td class="unit">mg/l</td></tr>
+        <tr><td>Sulfat (SO4<sup>2-</sup>)</td><td class="value">38</td><td class="unit">mg/l</td></tr>
+        <tr><td>Chlorid (Cl<sup>-</sup>)</td><td class="value">40</td><td class="unit">mg/l</td></tr>
+      </tbody>
+    </table>
+
+    <div class="addendum">Mit Kohlensäure versetzt.</div>
+
+    <div class="footer">
+      <span>Abgefüllt an der Quelle</span>
+      <span>0,75 l · Mehrweg-Glasflasche</span>
+    </div>
+  </div>
+</body>
+</html>

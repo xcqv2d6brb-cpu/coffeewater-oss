@@ -1,0 +1,324 @@
+{
+  "title": "Coffeewater",
+  "subtitle": "Which supermarket water matches your coffee?",
+  "nav": {
+    "tool": "Tool",
+    "features": "What it does",
+    "manifesto": "Manifesto",
+    "language": "Language",
+    "tag": "lab record",
+    "status": "calibrated"
+  },
+  "hero": {
+    "eyebrow": "Edition 01 · now",
+    "titleA": "which water.",
+    "titleAccent": "makes",
+    "titleB": "the coffee.",
+    "lede": "Mineral content drives acidity, body and extraction. We tell you which supermarket water works best for the coffee maker in your vacation rental.",
+    "cta1": "Start the tool",
+    "cta2": "How it works",
+    "spec": {
+      "countriesLabel": "Countries",
+      "countriesValue": "5",
+      "watersLabel": "Waters",
+      "watersValue": "{count}",
+      "methodsLabel": "Methods",
+      "methodsValue": "4",
+      "sourcesLabel": "Sources",
+      "sourcesValue": "SCA · Hoffmann"
+    },
+    "protocol": {
+      "label": "test protocol",
+      "reference": "reference values · sca",
+      "footnote": "ppm as caco₃ equivalent · example values for filter/pour-over · source: sca water standard"
+    }
+  },
+  "tool": {
+    "eyebrow": "Tool",
+    "title": "let's find your water.",
+    "field1": "field 01 · country",
+    "field2": "field 02 · brew method"
+  },
+  "step": {
+    "country": "Where are you?",
+    "region": "Your German state (optional)",
+    "regionAll": "all of Germany",
+    "retailers": "Where do you shop? (optional)",
+    "brewMethod": "How do you brew?"
+  },
+  "result": {
+    "top": "Top pick",
+    "alternatives": "Alternatives",
+    "score": "Score",
+    "reasons": "Why",
+    "noResults": "No waters found for this combo. Try another country or fewer filters."
+  },
+  "scan": {
+    "cta": "Not on the shelf or brand missing? Photograph the label",
+    "uploading": "Reading label ...",
+    "result": "Scan result",
+    "error": {
+      "rate_limited": "Too many scans in a short time. Wait a few minutes and try again.",
+      "payload_too_large": "The photo is too large (max 4 MB). Please try again.",
+      "unsupported_media_type": "This image format is not supported. Best take the photo directly with your camera.",
+      "scan_failed": "The label could not be read. Get closer, make sure the text is sharp and avoid glare.",
+      "scan_unavailable": "Scanning is temporarily unavailable. Please try again later.",
+      "network": "No connection. Check your network and try again.",
+      "generic": "The scan did not work. Please try again."
+    }
+  },
+  "brewMethod": {
+    "filter": "Filter / Pour-Over",
+    "espresso": "Espresso",
+    "aeropress_moka": "AeroPress / Moka",
+    "cold_brew": "Cold Brew"
+  },
+  "features": {
+    "eyebrow": "What Coffeewater does",
+    "title": "four things. nothing more.",
+    "f1": {
+      "title": "sca-grade scoring.",
+      "body": "Total hardness 50 to 175 ppm. Alkalinity 40 to 75 ppm. Weighted per brewing method."
+    },
+    "f2": {
+      "title": "{count} waters. eu-wide.",
+      "body": "Germany, Austria, Italy, Spain, France. Including discounter house brands."
+    },
+    "f3": {
+      "title": "snap the label.",
+      "body": "Brand not listed? Photo the label. Vision LLM extracts mineral values. Scored in seconds."
+    },
+    "f4": {
+      "title": "per brewing method.",
+      "body": "Filter, espresso, AeroPress, cold brew. Each gets its own target profile."
+    }
+  },
+  "manifesto": {
+    "eyebrow": "Manifesto",
+    "line": "coffee is 99 percent water. that one percent gets all your attention. we take care of the rest.",
+    "s1": {
+      "title": "the underrated variable.",
+      "body": "Beans, grinder, machine: everything gets discussed. The 99 percent from the bottle doesn't."
+    },
+    "s2": {
+      "title": "the science exists.",
+      "body": "SCA Standard 310. Hendon and Colonna-Dashwood. Hoffmann. It has all been researched. It just never stood next to the water shelf."
+    },
+    "s3": {
+      "title": "no lab required.",
+      "body": "Total hardness and alkalinity are printed on every label. They just need translating into a recommendation."
+    },
+    "s4": {
+      "title": "one input, one answer.",
+      "body": "Country. Brewing method. Result. That's all we ask."
+    },
+    "story": {
+      "title": "how it started.",
+      "p1": "Italy, holiday apartment. French press: not good. Moccamaster: not good enough. Even the espresso machine, packed along on purpose, didn't deliver like at home. It wasn't the beans, it wasn't the machine. That left the water.",
+      "p2": "Then the supermarket: a shelf full of bottles, all with mineral values on the label, and no idea which one works for espresso. Google didn't help, neither did ChatGPT. Yet the answer had existed for years: the SCA standard defines target ranges for hardness and alkalinity, Hendon and Colonna-Dashwood wrote down the chemistry, Hoffmann explained it. Just never at the shelf.",
+      "p3": "All I wanted back then was a simple, fast answer. It didn't exist. So we built it: {count} waters, four brewing methods, one input. So the answer is where the question happens: in front of the shelf."
+    },
+    "tap": {
+      "title": "what about tap water?",
+      "body": "If yours lands in the target zone: use it. At home you can look it up once in your waterworks report. On vacation you have no data. The bottle has it printed on the label. And your espresso machine prefers soft water anyway."
+    },
+    "link": "Start the tool"
+  },
+  "scoring": {
+    "sparkling": "Sparkling – not suited for brewing",
+    "sodium_high": "Sodium high ({na} mg/L) – can taste flat",
+    "mg_good": "Good Mg ratio ({mg} mg/L) – extracts brighter notes",
+    "too_soft": "Too soft ({th} ppm) – thin extraction",
+    "too_hard": "Too hard ({th} ppm) – scaling risk, dull taste",
+    "alk_low": "Alkalinity low ({alk} ppm) – can turn sour or sharp",
+    "alk_high": "Alkalinity high ({alk} ppm) – acidity gets buffered, tastes flat",
+    "verdict_excellent": "Excellent choice for this brew method",
+    "verdict_solid": "Solid choice",
+    "verdict_ok": "Acceptable – some trade-offs"
+  },
+  "measure": {
+    "th": "total hardness",
+    "alk": "alkalinity",
+    "zone": "target zone {min}–{max} {unit}"
+  },
+  "carbonation": {
+    "still": "still",
+    "medium": "lightly sparkling",
+    "sparkling": "sparkling"
+  },
+  "country": {
+    "DE": "Germany",
+    "AT": "Austria",
+    "IT": "Italy",
+    "ES": "Spain",
+    "FR": "France"
+  },
+  "waterCard": {
+    "probe": "sample {rank} · {carbonation} · {country}",
+    "method": "tested for: {method}",
+    "scoreLabel": "water score",
+    "verifiedStamp": "verified",
+    "verifiedSub": "sca standard",
+    "estimated": "estimated",
+    "lastCalibration": "last calibrated: {date}",
+    "sourceLink": "view source"
+  },
+  "footer": {
+    "tagline": "Water is not negotiable.",
+    "col1": {
+      "label": "Tool",
+      "i1": "Filter",
+      "i2": "Espresso",
+      "i3": "AeroPress",
+      "i4": "Cold Brew"
+    },
+    "col2": {
+      "label": "Knowledge",
+      "i1": "Manifesto",
+      "i2": "Sources",
+      "i3": "Methodology"
+    },
+    "col4": {
+      "label": "Follow"
+    },
+    "copyright": "© 2026 coffeewater",
+    "imprint": "Imprint",
+    "privacy": "Privacy"
+  },
+  "breadcrumb": {
+    "home": "Home"
+  },
+  "waterDetail": {
+    "kicker": "water analysis · {carbonation} · {countries}",
+    "ionsHeading": "ions",
+    "metaTitle": "{brand} {product}: mineral content and coffee suitability",
+    "metaDescriptionGood": "{brand} {product} has {th} ppm total hardness and {alk} ppm alkalinity. Good match for {method} ({score}/100). All minerals and alternatives.",
+    "metaDescriptionPoor": "{brand} {product} has {th} ppm total hardness and {alk} ppm alkalinity. Not well suited for coffee: {grund}. With mineral values and better-matching waters.",
+    "grund": {
+      "too_hard": "too hard",
+      "too_soft": "too soft",
+      "alk_high": "alkalinity too high",
+      "alk_low": "alkalinity too low",
+      "sodium_high": "sodium high",
+      "sparkling": "carbonated",
+      "generic": "minerals outside the target range"
+    },
+    "answer": {
+      "good": "Good for {method}: score {score}/100, total hardness and alkalinity within the target range.",
+      "poorTH": "Not suitable for {method}: total hardness {value} ppm, recommended is {min} to {max} ppm.",
+      "poorAlk": "Not suitable for {method}: alkalinity {value} ppm, recommended is {min} to {max} ppm.",
+      "poorSodium": "Not suitable for {method}: sodium {value} mg/L, the recommended maximum is {max} mg/L.",
+      "poorSparkling": "Not suitable for coffee: {name} is carbonated.",
+      "poorGeneric": "Not ideal for {method}: total hardness {th} ppm, alkalinity {alk} ppm, outside the optimal range."
+    },
+    "suitableHeading": "suitable for",
+    "similarHeading": "similar waters",
+    "similarEmpty": "No similar waters found in the same countries.",
+    "toolLinkText": "Which water suits your coffee better?",
+    "ctaHeading": "find your water",
+    "ctaText": "Open the tool",
+    "verdict": {
+      "sparkling": "{brand} {product} is carbonated and therefore not suitable for any of the four brewing methods.",
+      "excellent": {
+        "v0": "{brand} {product} is a very good match for {bestMethod} ({score}/100) — mineral content and alkalinity sit close to the SCA target profile.",
+        "v1": "For {bestMethod}, {brand} {product} is an excellent choice: {score}/100, barely any compromise on hardness or alkalinity."
+      },
+      "solid": {
+        "v0": "{brand} {product} works solidly for {bestMethod} ({score}/100) — not perfect, but well within a usable range.",
+        "v1": "For {bestMethod}, {brand} {product} scores {score}/100: solid, though not optimal."
+      },
+      "weak": {
+        "v0": "{brand} {product} is a poor fit for {bestMethod} ({score}/100) — hardness or alkalinity sit well outside the target zone.",
+        "v1": "For {bestMethod}, {brand} {product} only reaches {score}/100 — a weak choice as coffee water."
+      }
+    },
+    "regionalIn": "Regionally available in: {regions}",
+    "delisted": {
+      "metaTitle": "{brand} {product}: discontinued, archived minerals and alternatives",
+      "metaTitleUnverified": "{brand} {product}: mineral content and alternatives",
+      "metaDescription": "{brand} {product}: total hardness {th} ppm, alkalinity {alk} ppm (archived). Similar waters for comparison.",
+      "badge": "archived",
+      "noteDiscontinued": "No longer sold.",
+      "noteUnverified": "Data no longer verifiable.",
+      "mineralsHeading": "archived minerals"
+    }
+  },
+  "methodGuide": {
+    "metaTitle": "{method} — water profile for coffee",
+    "metaDescription": "Target mineral profile for {method}: total hardness {thMin}–{thMax} ppm, alkalinity {alkMin}–{alkMax} ppm. Top waters by country.",
+    "intro": {
+      "filter": "Filter and pour-over need enough minerals for extraction, but not so much hardness that it flattens the flavours. Target: 50–175 ppm total hardness, 40–75 ppm alkalinity, favouring magnesium for brighter, cleaner cups.",
+      "espresso": "Espresso tolerates less hardness than filter but needs more alkalinity to buffer the high acidity under pressure. Target: 35–120 ppm total hardness, 50–130 ppm alkalinity.",
+      "aeropress_moka": "AeroPress and Moka sit between filter and espresso: short contact time, but high pressure or immersion. Target: 50–150 ppm total hardness, 40–100 ppm alkalinity, favouring magnesium.",
+      "cold_brew": "Cold brew extracts over hours at room temperature — more total hardness compensates for the missing heat. Target: 50–200 ppm total hardness, 30–80 ppm alkalinity."
+    },
+    "measureHeading": "measurement log",
+    "maxSodiumLabel": "maximum sodium",
+    "preferMagnesiumLabel": "magnesium preferred",
+    "preferMagnesiumYes": "yes",
+    "preferMagnesiumNo": "no",
+    "sourcesHeading": "sources",
+    "topHeading": "top 10 by country",
+    "topSubheading": "top 10 · {country}",
+    "equipmentHeading": "equipment for brewing water"
+  },
+  "equipment": {
+    "items": {
+      "feinwaage-timemore-black-mirror-basic-2": {
+        "category": "Precision Scale",
+        "relevance": "0.1g precision reveals even small errors in the coffee-to-water ratio and is essential for repeatable extraction."
+      },
+      "gooseneck-kettle-elektrisch-fellow-stagg-ekg": {
+        "category": "Gooseneck Kettle",
+        "relevance": "Precise brewing temperature (92–96 °C) determines how strongly the minerals dissolved in the water extract flavor."
+      },
+      "gooseneck-kettle-herd-fellow-stagg-stovetop": {
+        "category": "Gooseneck Kettle",
+        "relevance": "A more affordable entry into controlled pouring without electronics, for anyone who'd rather invest in water quality first than in gadgets."
+      },
+      "tds-messgeraet-hm-digital-tds-3": {
+        "category": "TDS Meter",
+        "relevance": "Makes the mineral concentration of your brewing water measurable in ppm, so the core lever of the Coffee-Water-Finder becomes verifiable."
+      },
+      "wasserfilter-kanne-brita-marella": {
+        "category": "Water Filter Pitcher",
+        "relevance": "Reduces chlorine and limescale from tap water to create a neutral base, before minerals are dosed in for brewing water."
+      },
+      "mineralien-konzentrat-third-wave-water": {
+        "category": "Mineral Concentrate",
+        "relevance": "A ready-made mineral recipe based on the SCA water standard that turns distilled water directly into reproducible brewing water – the core product for this topic."
+      },
+      "handmuehle-timemore-chestnut-c3": {
+        "category": "Hand Grinder",
+        "relevance": "A consistent grind size is the second major lever for extraction besides water, without which any water optimization stays ineffective."
+      },
+      "dripper-hario-v60-keramik": {
+        "category": "Dripper / Filter",
+        "relevance": "The most widely used pour-over dripper in the specialty scene and a standard reference for calibrating water recipes and brew times."
+      },
+      "filterpapier-hario-v60-100er": {
+        "category": "Filter Papers",
+        "relevance": "A regularly repurchased consumable for the dripper – for consistent filter quality without off-flavors."
+      },
+      "serverkanne-hario-range-server": {
+        "category": "Server Carafe",
+        "relevance": "Catches the finished coffee-water brew, and the scale on the server makes the ratio of coffee to optimized water visible."
+      }
+    }
+  },
+  "affiliate": {
+    "adLabel": "Ad",
+    "viewOnAmazon": "view on amazon",
+    "footerDisclosure": "As an Amazon Associate we earn from qualifying purchases."
+  },
+  "legal": {
+    "imprintDescription": "Legal notice and contact details for coffeewater.",
+    "privacyDescription": "How coffeewater processes personal data."
+  },
+  "mix": {
+    "kicker": "Better blended",
+    "parts": "{partsA, plural, one {# part} other {# parts}} {brandA} + {partsB, plural, one {# part} other {# parts}} {brandB}",
+    "vsSingle": "Best single water: {score} points",
+    "howTo": "Mix before brewing, for example in a carafe."
+  }
+}

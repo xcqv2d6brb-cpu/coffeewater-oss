@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<title>Etikett Quellfrisch Still</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 800px;
+    height: 1100px;
+  }
+  body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background: #f4f7fb;
+    color: #1c2b3a;
+  }
+  .label {
+    width: 800px;
+    height: 1100px;
+    padding: 50px 58px;
+    background: #ffffff;
+    border: 8px solid #16496e;
+    position: relative;
+  }
+  .brand {
+    text-align: center;
+    font-size: 50px;
+    letter-spacing: 2px;
+    color: #16496e;
+    font-weight: 300;
+  }
+  .subbrand {
+    text-align: center;
+    font-size: 18px;
+    letter-spacing: 5px;
+    color: #4a6a85;
+    margin-top: 8px;
+    text-transform: uppercase;
+  }
+  .claim {
+    text-align: center;
+    font-size: 22px;
+    color: #16496e;
+    margin-top: 30px;
+    font-weight: 600;
+    letter-spacing: 1px;
+  }
+  .claim-sub {
+    text-align: center;
+    font-size: 15px;
+    color: #4a6a85;
+    margin-top: 6px;
+  }
+  .divider {
+    height: 2px;
+    background: #16496e;
+    margin: 32px 0 0;
+  }
+  .section-title {
+    margin-top: 34px;
+    font-size: 21px;
+    font-weight: 600;
+    color: #16496e;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 14px;
+    font-size: 18px;
+  }
+  table caption {
+    text-align: left;
+    font-size: 14px;
+    color: #4a6a85;
+    margin-bottom: 8px;
+    caption-side: top;
+  }
+  th, td {
+    text-align: left;
+    padding: 8px 6px;
+    border-bottom: 1px solid #cfdbe6;
+  }
+  th {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #4a6a85;
+    border-bottom: 2px solid #16496e;
+  }
+  td.value {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+  }
+  td.unit {
+    text-align: left;
+    color: #4a6a85;
+    width: 90px;
+  }
+  .addendum {
+    margin-top: 26px;
+    font-size: 17px;
+    color: #1c2b3a;
+  }
+  .footer {
+    position: absolute;
+    bottom: 46px;
+    left: 58px;
+    right: 58px;
+    font-size: 13px;
+    color: #4a6a85;
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #cfdbe6;
+    padding-top: 10px;
+  }
+</style>
+</head>
+<body>
+  <div class="label">
+    <div class="brand">Quellfrisch</div>
+    <div class="subbrand">Natürliches Mineralwasser</div>
+    <div class="claim">Ohne Kohlensäure</div>
+    <div class="claim-sub">Still &middot; besonders mild im Geschmack</div>
+    <div class="divider"></div>
+
+    <div class="section-title">Mineralstoffe in mg/l</div>
+    <table>
+      <caption>Analyse der amtlich anerkannten Quellenschutzstelle</caption>
+      <thead>
+        <tr><th>Bestandteil</th><th>Gehalt</th><th></th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Calcium (Ca<sup>2+</sup>)</td><td class="value">11,5</td><td class="unit">mg/l</td></tr>
+        <tr><td>Magnesium (Mg<sup>2+</sup>)</td><td class="value">8</td><td class="unit">mg/l</td></tr>
+        <tr><td>Natrium (Na<sup>+</sup>)</td><td class="value">11,6</td><td class="unit">mg/l</td></tr>
+        <tr><td>Hydrogencarbonat (HCO3<sup>-</sup>)</td><td class="value">71</td><td class="unit">mg/l</td></tr>
+      </tbody>
+    </table>
+
+    <div class="addendum">Ohne Kohlensäure.</div>
+
+    <div class="footer">
+      <span>Abgefüllt an der Quelle</span>
+      <span>1,0 l · PET-Einwegflasche</span>
+    </div>
+  </div>
+</body>
+</html>

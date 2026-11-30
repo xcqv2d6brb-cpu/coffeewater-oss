@@ -1,0 +1,324 @@
+{
+  "title": "Coffeewater",
+  "subtitle": "Quelle eau du supermarché pour ton café?",
+  "nav": {
+    "tool": "Tool",
+    "features": "Ce que ça fait",
+    "manifesto": "Manifeste",
+    "language": "Langue",
+    "tag": "lab record",
+    "status": "calibré"
+  },
+  "hero": {
+    "eyebrow": "Édition 01 · maintenant",
+    "titleA": "quelle eau.",
+    "titleAccent": "fait",
+    "titleB": "le café.",
+    "lede": "Les minéraux décident acidité, corps et extraction. On te dit quelle eau du supermarché fonctionne pour la cafetière de ta location.",
+    "cta1": "Lancer l'outil",
+    "cta2": "Comment ça marche",
+    "spec": {
+      "countriesLabel": "Pays",
+      "countriesValue": "5",
+      "watersLabel": "Eaux",
+      "watersValue": "{count}",
+      "methodsLabel": "Méthodes",
+      "methodsValue": "4",
+      "sourcesLabel": "Sources",
+      "sourcesValue": "SCA · Hoffmann"
+    },
+    "protocol": {
+      "label": "protocole de mesure",
+      "reference": "valeurs de référence · sca",
+      "footnote": "ppm en équivalent caco₃ · valeurs d'exemple pour filtre/pour-over · source : norme sca eau"
+    }
+  },
+  "tool": {
+    "eyebrow": "Outil",
+    "title": "trouvons ton eau.",
+    "field1": "champ 01 · pays",
+    "field2": "champ 02 · méthode"
+  },
+  "step": {
+    "country": "Où es-tu?",
+    "region": "Ton Land allemand (optionnel)",
+    "regionAll": "toute l'Allemagne",
+    "retailers": "Où achètes-tu? (optionnel)",
+    "brewMethod": "Comment prépares-tu le café?"
+  },
+  "result": {
+    "top": "Meilleur choix",
+    "alternatives": "Alternatives",
+    "score": "Score",
+    "reasons": "Pourquoi",
+    "noResults": "Aucun résultat. Essaie un autre pays ou moins de filtres."
+  },
+  "scan": {
+    "cta": "Pas en rayon ou marque absente ? Photographie l'étiquette",
+    "uploading": "Lecture de l'étiquette ...",
+    "result": "Résultat du scan",
+    "error": {
+      "rate_limited": "Trop de scans en peu de temps. Attends quelques minutes et réessaie.",
+      "payload_too_large": "La photo est trop lourde (max 4 Mo). Réessaie.",
+      "unsupported_media_type": "Ce format d'image n'est pas pris en charge. Prends la photo directement avec l'appareil photo.",
+      "scan_failed": "L'étiquette n'a pas pu être lue. Rapproche-toi, veille à un texte net et évite les reflets.",
+      "scan_unavailable": "Le scan est momentanément indisponible. Réessaie plus tard.",
+      "network": "Pas de connexion. Vérifie ton réseau et réessaie.",
+      "generic": "Le scan n'a pas fonctionné. Réessaie."
+    }
+  },
+  "brewMethod": {
+    "filter": "Filtre / Pour-Over",
+    "espresso": "Espresso",
+    "aeropress_moka": "AeroPress / Moka",
+    "cold_brew": "Cold Brew"
+  },
+  "features": {
+    "eyebrow": "Ce que Coffeewater fait",
+    "title": "quatre choses. rien de plus.",
+    "f1": {
+      "title": "scoring sca.",
+      "body": "Dureté totale 50 à 175 ppm. Alcalinité 40 à 75 ppm. Pondéré par méthode."
+    },
+    "f2": {
+      "title": "{count} eaux. toute l'ue.",
+      "body": "Allemagne, Autriche, Italie, Espagne, France. Marques de distributeur incluses."
+    },
+    "f3": {
+      "title": "photographier l'étiquette.",
+      "body": "Marque absente? Photo. Vision-LLM extrait les valeurs. Score en quelques secondes."
+    },
+    "f4": {
+      "title": "par méthode.",
+      "body": "Filtre, espresso, AeroPress, cold brew. Chacun a son profil cible."
+    }
+  },
+  "manifesto": {
+    "eyebrow": "Manifeste",
+    "line": "le café c'est 99 pour cent d'eau. le pour cent restant reçoit toute ton attention. nous nous occupons du reste.",
+    "s1": {
+      "title": "la variable sous-estimée.",
+      "body": "Grains, moulin, machine: tout est débattu. Les 99 pour cent de la bouteille, jamais."
+    },
+    "s2": {
+      "title": "la science existe déjà.",
+      "body": "SCA Standard 310. Hendon et Colonna-Dashwood. Hoffmann. Tout est étudié. Ça n'a juste jamais été affiché au rayon des eaux."
+    },
+    "s3": {
+      "title": "pas besoin de labo.",
+      "body": "Dureté totale et alcalinité figurent sur chaque étiquette. Il suffit de les traduire en recommandation."
+    },
+    "s4": {
+      "title": "une entrée, une réponse.",
+      "body": "Pays. Méthode. Résultat. On ne demande rien de plus."
+    },
+    "story": {
+      "title": "comment c'est arrivé.",
+      "p1": "Italie, location de vacances. French press: pas bon. Moccamaster: insuffisant. Même la machine espresso, emportée exprès dans les bagages, ne livrait pas comme à la maison. Ce n'étaient pas les grains, ni la machine. Restait l'eau.",
+      "p2": "Puis le supermarché: un rayon plein de bouteilles, toutes avec leurs valeurs minérales sur l'étiquette, et aucune idée de laquelle convient à l'espresso. Google n'a pas aidé, ChatGPT non plus. La réponse existait pourtant depuis longtemps: le standard SCA définit des plages cibles pour la dureté et l'alcalinité, Hendon et Colonna-Dashwood ont écrit la chimie, Hoffmann l'a expliquée. Mais jamais au rayon.",
+      "p3": "Ce que je voulais, c'était une réponse simple et rapide. Elle n'existait pas. Alors on l'a construite: {count} eaux, quatre méthodes, une entrée. Pour que la réponse soit là où naît la question: devant le rayon."
+    },
+    "tap": {
+      "title": "et l'eau du robinet?",
+      "body": "Si la tienne est dans la zone cible: prends-la. À la maison, tu peux vérifier une fois auprès de ta compagnie des eaux. En vacances, tu n'as aucune donnée. La bouteille les a imprimées sur l'étiquette. Et ta machine espresso préfère l'eau douce de toute façon."
+    },
+    "link": "Lancer l'outil"
+  },
+  "scoring": {
+    "sparkling": "Gazeuse – ne convient pas à l'infusion",
+    "sodium_high": "Sodium élevé ({na} mg/L) – peut donner un goût plat",
+    "mg_good": "Bon ratio de Mg ({mg} mg/L) – extrait des arômes plus vifs",
+    "too_soft": "Trop douce ({th} ppm) – extraction faible",
+    "too_hard": "Trop dure ({th} ppm) – risque de tartre, goût terne",
+    "alk_low": "Alcalinité basse ({alk} ppm) – peut devenir acide ou piquant",
+    "alk_high": "Alcalinité élevée ({alk} ppm) – l'acidité est tamponnée, goût plat",
+    "verdict_excellent": "Excellent choix pour cette méthode",
+    "verdict_solid": "Bon choix",
+    "verdict_ok": "Acceptable – quelques compromis"
+  },
+  "measure": {
+    "th": "dureté totale",
+    "alk": "alcalinité",
+    "zone": "zone cible {min}–{max} {unit}"
+  },
+  "carbonation": {
+    "still": "plate",
+    "medium": "légèrement gazeuse",
+    "sparkling": "gazeuse"
+  },
+  "country": {
+    "DE": "Allemagne",
+    "AT": "Autriche",
+    "IT": "Italie",
+    "ES": "Espagne",
+    "FR": "France"
+  },
+  "waterCard": {
+    "probe": "échantillon {rank} · {carbonation} · {country}",
+    "method": "testé pour : {method}",
+    "scoreLabel": "score eau",
+    "verifiedStamp": "vérifié",
+    "verifiedSub": "norme sca",
+    "estimated": "estimé",
+    "lastCalibration": "dernier étalonnage : {date}",
+    "sourceLink": "voir la source"
+  },
+  "footer": {
+    "tagline": "L'eau n'est pas un détail.",
+    "col1": {
+      "label": "Outil",
+      "i1": "Filtre",
+      "i2": "Espresso",
+      "i3": "AeroPress",
+      "i4": "Cold Brew"
+    },
+    "col2": {
+      "label": "Connaissance",
+      "i1": "Manifeste",
+      "i2": "Sources",
+      "i3": "Méthodologie"
+    },
+    "col4": {
+      "label": "Suivre"
+    },
+    "copyright": "© 2026 coffeewater",
+    "imprint": "Mentions légales",
+    "privacy": "Confidentialité"
+  },
+  "breadcrumb": {
+    "home": "Accueil"
+  },
+  "waterDetail": {
+    "kicker": "analyse d'eau · {carbonation} · {countries}",
+    "ionsHeading": "ions",
+    "metaTitle": "{brand} {product} : minéraux et adéquation pour le café",
+    "metaDescriptionGood": "{brand} {product} a {th} ppm de dureté totale et {alk} ppm d'alcalinité. Bien adaptée pour {method} ({score}/100). Tous les minéraux et alternatives.",
+    "metaDescriptionPoor": "{brand} {product} a {th} ppm de dureté totale et {alk} ppm d'alcalinité. Peu adaptée au café : {grund}. Avec les minéraux et des eaux mieux adaptées.",
+    "grund": {
+      "too_hard": "trop dure",
+      "too_soft": "trop douce",
+      "alk_high": "alcalinité trop élevée",
+      "alk_low": "alcalinité trop basse",
+      "sodium_high": "sodium élevé",
+      "sparkling": "gazeuse",
+      "generic": "minéraux hors de la zone cible"
+    },
+    "answer": {
+      "good": "Bien adaptée pour {method} : score {score}/100, dureté totale et alcalinité dans la zone cible.",
+      "poorTH": "Peu adaptée pour {method} : dureté totale {value} ppm, recommandé entre {min} et {max} ppm.",
+      "poorAlk": "Peu adaptée pour {method} : alcalinité {value} ppm, recommandé entre {min} et {max} ppm.",
+      "poorSodium": "Peu adaptée pour {method} : sodium {value} mg/L, recommandé au maximum {max} mg/L.",
+      "poorSparkling": "Peu adaptée pour le café : {name} est gazeuse.",
+      "poorGeneric": "Pas idéale pour {method} : dureté totale {th} ppm, alcalinité {alk} ppm, hors de la zone optimale."
+    },
+    "suitableHeading": "adapté pour",
+    "similarHeading": "eaux similaires",
+    "similarEmpty": "Aucune eau similaire trouvée dans les mêmes pays.",
+    "toolLinkText": "Quelle eau convient mieux à ton café ?",
+    "ctaHeading": "trouve ton eau",
+    "ctaText": "Ouvrir l'outil",
+    "verdict": {
+      "sparkling": "{brand} {product} est gazeuse et ne convient donc à aucune des quatre méthodes d'extraction.",
+      "excellent": {
+        "v0": "{brand} {product} convient très bien pour {bestMethod} ({score}/100) — minéralité et alcalinité proches du profil cible SCA.",
+        "v1": "Pour {bestMethod}, {brand} {product} est un excellent choix : {score}/100, presque aucun compromis sur la dureté ou l'alcalinité."
+      },
+      "solid": {
+        "v0": "{brand} {product} fonctionne bien pour {bestMethod} ({score}/100) — pas parfait, mais dans une plage utilisable.",
+        "v1": "Pour {bestMethod}, {brand} {product} obtient {score}/100 : correct, sans être optimal."
+      },
+      "weak": {
+        "v0": "{brand} {product} convient mal pour {bestMethod} ({score}/100) — dureté ou alcalinité nettement hors de la zone cible.",
+        "v1": "Pour {bestMethod}, {brand} {product} n'atteint que {score}/100 — un choix faible comme eau à café."
+      }
+    },
+    "regionalIn": "Disponible en région : {regions}",
+    "delisted": {
+      "metaTitle": "{brand} {product} : retirée de la vente, minéraux archivés et alternatives",
+      "metaTitleUnverified": "{brand} {product} : minéraux et alternatives",
+      "metaDescription": "{brand} {product} : dureté totale {th} ppm, alcalinité {alk} ppm (archivé). Eaux similaires en comparaison.",
+      "badge": "archivé",
+      "noteDiscontinued": "Plus en vente.",
+      "noteUnverified": "Données non vérifiables.",
+      "mineralsHeading": "minéraux archivés"
+    }
+  },
+  "methodGuide": {
+    "metaTitle": "{method} — profil d'eau pour le café",
+    "metaDescription": "Profil minéral cible pour {method} : dureté totale {thMin}–{thMax} ppm, alcalinité {alkMin}–{alkMax} ppm. Meilleures eaux par pays.",
+    "intro": {
+      "filter": "Le filtre et le pour-over ont besoin de suffisamment de minéraux pour l'extraction, sans une dureté qui écrase les arômes. Cible : 50–175 ppm de dureté totale, 40–75 ppm d'alcalinité, avec une préférence pour le magnésium pour des tasses plus claires et plus nettes.",
+      "espresso": "L'espresso supporte moins de dureté que le filtre, mais a besoin de plus d'alcalinité pour tamponner l'acidité élevée sous pression. Cible : 35–120 ppm de dureté totale, 50–130 ppm d'alcalinité.",
+      "aeropress_moka": "L'AeroPress et la Moka se situent entre le filtre et l'espresso : temps de contact court, mais pression élevée ou immersion. Cible : 50–150 ppm de dureté totale, 40–100 ppm d'alcalinité, avec une préférence pour le magnésium.",
+      "cold_brew": "Le cold brew extrait pendant des heures à température ambiante — une dureté totale plus élevée compense l'absence de chaleur. Cible : 50–200 ppm de dureté totale, 30–80 ppm d'alcalinité."
+    },
+    "measureHeading": "protocole de mesure",
+    "maxSodiumLabel": "sodium maximum",
+    "preferMagnesiumLabel": "magnésium préféré",
+    "preferMagnesiumYes": "oui",
+    "preferMagnesiumNo": "non",
+    "sourcesHeading": "sources",
+    "topHeading": "top 10 par pays",
+    "topSubheading": "top 10 · {country}",
+    "equipmentHeading": "équipement pour l'eau d'infusion"
+  },
+  "equipment": {
+    "items": {
+      "feinwaage-timemore-black-mirror-basic-2": {
+        "category": "Balance de précision",
+        "relevance": "Une précision de 0,1 g rend visibles même les petites erreurs dans le ratio café-eau et conditionne une extraction reproductible."
+      },
+      "gooseneck-kettle-elektrisch-fellow-stagg-ekg": {
+        "category": "Bouilloire col de cygne",
+        "relevance": "Une température d'infusion précise (92–96 °C) détermine avec quelle intensité les minéraux dissous dans l'eau extraient les arômes."
+      },
+      "gooseneck-kettle-herd-fellow-stagg-stovetop": {
+        "category": "Bouilloire col de cygne",
+        "relevance": "Une entrée plus abordable dans le versement contrôlé, sans électronique, pour qui préfère d'abord investir dans la qualité de l'eau plutôt que dans la technique."
+      },
+      "tds-messgeraet-hm-digital-tds-3": {
+        "category": "Testeur TDS",
+        "relevance": "Rend mesurable en ppm la concentration minérale de l'eau de préparation, ce qui permet de vérifier le levier central du Coffee-Water-Finder."
+      },
+      "wasserfilter-kanne-brita-marella": {
+        "category": "Carafe filtrante",
+        "relevance": "Réduit le chlore et le calcaire de l'eau du robinet pour créer une base neutre, avant l'ajout ciblé de minéraux pour l'eau d'infusion."
+      },
+      "mineralien-konzentrat-third-wave-water": {
+        "category": "Concentré minéral",
+        "relevance": "Une recette minérale prête à l'emploi conforme à la norme SCA, qui transforme directement l'eau distillée en eau d'infusion reproductible – le produit central de cette thématique."
+      },
+      "handmuehle-timemore-chestnut-c3": {
+        "category": "Moulin manuel",
+        "relevance": "Une mouture homogène est, avec l'eau, le second levier majeur de l'extraction, sans lequel toute optimisation de l'eau reste sans effet."
+      },
+      "dripper-hario-v60-keramik": {
+        "category": "Dripper / Filtre",
+        "relevance": "Le dripper manuel le plus utilisé dans le monde du café de spécialité, référence standard pour calibrer recettes d'eau et temps d'infusion."
+      },
+      "filterpapier-hario-v60-100er": {
+        "category": "Filtres papier",
+        "relevance": "Un consommable régulièrement racheté pour le dripper – pour une qualité de filtration constante, sans goût parasite."
+      },
+      "serverkanne-hario-range-server": {
+        "category": "Carafe de service",
+        "relevance": "Recueille le café infusé, l'échelle graduée sur le server rend visible le ratio entre café et eau optimisée."
+      }
+    }
+  },
+  "affiliate": {
+    "adLabel": "Publicité",
+    "viewOnAmazon": "voir sur amazon",
+    "footerDisclosure": "En tant que partenaire Amazon, nous touchons une commission sur les achats remplissant les conditions requises."
+  },
+  "legal": {
+    "imprintDescription": "Mentions légales et coordonnées de coffeewater.",
+    "privacyDescription": "Comment coffeewater traite les données personnelles."
+  },
+  "mix": {
+    "kicker": "Mieux en mélange",
+    "parts": "{partsA, plural, one {# part} other {# parts}} {brandA} + {partsB, plural, one {# part} other {# parts}} {brandB}",
+    "vsSingle": "Meilleure eau seule : {score} points",
+    "howTo": "Mélanger avant l'infusion, par exemple dans une carafe."
+  }
+}
